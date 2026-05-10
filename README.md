@@ -1,3 +1,6 @@
+🎓 Unimarket: Student-to-Student Secondhand Marketplace
+Unimarket is a dedicated web platform designed to facilitate the exchange, sale, and purchase of secondhand items exclusively within a school or university community. By connecting students directly, Unimarket promotes sustainability, affordability, and a safer trading environment compared to public marketplaces.
+
 # Installation
 
 ## Prerequisites
